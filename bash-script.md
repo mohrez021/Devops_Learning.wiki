@@ -208,3 +208,10 @@ from os import environ, getpid
 print(f'CLASS={environ.get("CLASS", "NONE")} in python')
 print(f'test.py_PID={getpid()}')
 ```
+output:
+```
+CLASS=**Devops** in shell
+test.sh_PID=**1681**
+CLASS=**Devops** in python
+test.py_PID=**1682**
+```
