@@ -187,10 +187,10 @@ print(f'test.py_PID={getpid()}')
 ```
 output:
 ```
-CLASS=**Devops** in shell
-test.sh_PID=**1673**
-CLASS=**NONE** in python
-test.py_PID=**1674**
+CLASS=Devops in shell
+test.sh_PID=1673
+CLASS=NONE in python
+test.py_PID=1674
 ```
 - ex9: how child process could access the local variable? we should **export** it
 - test.sh
@@ -210,8 +210,8 @@ print(f'test.py_PID={getpid()}')
 ```
 output:
 ```
-CLASS=**Devops** in shell
-test.sh_PID=**1681**
-CLASS=**Devops** in python
-test.py_PID=**1682**
+CLASS=Devops in shell
+test.sh_PID=1681
+CLASS=Devops in python
+test.py_PID=1682
 ```
