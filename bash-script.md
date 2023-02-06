@@ -40,6 +40,31 @@ print("hello devops")
     5. Scope: Variables in Bash have either a local or global scope. Local variables are only available within the current shell or script, while global variables are available throughout the system.
     6. Export: To make a variable available to child processes, you must export it using the "export" command, like this: export variable_name.
 
+## Environment variables, local variables, global variables, and shell variables are all ways to store values in different scopes of a program.
+- Environment variables: Variables that are set in the environment and can be accessed by any child process. They are usually set system-wide and persist even after a user logs out. (/etc/environment , ~/.bash_profile)
+- Global variables: Variables that are defined outside of any function or block and can be accessed from anywhere in the program. They persist until the program terminates.
+- To define a global variable, simply declare it outside of any function or block of code:
+```
+foo=10
+```
+- Local variables: Variables that are defined within a function or a block of code and are only accessible within that function or block. They are often used to temporarily store values.
+- To define a local variable, use the local keyword before declaring it within a function:
+```
+function my_func {
+  local bar=20
+}
+```
+- Shell variables: Variables that are used in shell scripts and are specific to the shell in which they are defined. They are used to store values and are often used to pass values between commands in a shell script.
+- *It's important to note that the value of a local variable is not accessible outside of its scope, and changes made to a local variable do not affect the value of a global variable with the same name.*
+
+.
+
+    
+
+ 
+
+ 
+
 - ex2: define variable
 ```
 #!/bin/bash
@@ -106,3 +131,23 @@ output:
 Hello
 
 ```
+
+## bash script special variables:
+Here is a list of all the special variables in Bash scripts:
+
+    $#: number of arguments passed to the script
+    $@: all the arguments passed to the script as separate words
+    $?: exit status of the last executed command
+    $0: name of the script itself
+    $1, $2, ...: positional parameters, representing the values of the script's arguments
+    $, $@: similar to $@, but when enclosed in double quotes, $ returns all the arguments as a single word.
+    $!: process ID of the last executed background command
+    $_: the last argument of the previous command
+    $$: represents the process ID of the script itself.
+    $IFS: the Internal Field Separator, used to split words from input into arrays or variables
+    $PS1: the primary command prompt string
+    $PS2: the secondary command prompt string, used when entering multi-line commands
+    $RANDOM: a random integer between 0 and 32767
+    $LINENO: the current line number in the script
+
+These variables have specific uses and can be utilized to control the flow, manipulate arguments, and provide information about the script and its environment.
