@@ -151,3 +151,38 @@ Here is a list of all the special variables in Bash scripts:
     $LINENO: the current line number in the script
 
 These variables have specific uses and can be utilized to control the flow, manipulate arguments, and provide information about the script and its environment.
+
+- ex7: cause we are in our shell, both process id are equal and our local variable is accesible to "sh"
+```
+#!/bin/bash
+CLASS="Devops"
+echo $CLASS
+echo $$
+sh -c "echo $CLASS && echo $$"
+```
+output:
+```
+Devops
+1633
+Devops
+1633
+```
+
+ex8: cause we call a python script in shell (different process), The process IDs are distinct. and our local variable is not accesible in python code.
+> touch test.sh && touch test.py
+- test.sh
+```
+#!/bin/bash
+CLASS="Devops"
+echo $CLASS
+echo $$
+python test.py
+
+```
+- test.py
+```
+#/usr/bin/python
+from os import environ
+print(environ.get("CLASS", "NONE"))
+print(os.getpid())
+```
