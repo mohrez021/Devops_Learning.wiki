@@ -11,3 +11,10 @@ we should learn programming language(bash script, python, golang) in order to wr
 - add some features on prometheus application (add user/pass on dashboard) --> **Devops team (devops engineer)**
 - write a terraform provider and integrate it with our cloud / write a controller in order to send a notification when an application is deployed on our kubernetes cluster --> **Devops Team (devops stack developer/ stack integration developer)**  
 - write some midleware application to integrate main app with serverless environment(AWS, GCP,...) / write a midleware in order to connect a serverless DB with our main app --> **Cloud developer** 
+---
+# Bash scrrip:
+- extension is not important in unix, but The ".sh" extension is used to indicate that the file is a shell script and to associate it with the correct interpreter for execution.
+- required permissions to execute a script: **r-x**
+- How does unix base OS recognize a file is executable:
+  - compiled app: with file headers that shows this is a linked binary with a special format.
+  - script (interpreter) app: with `#!/path/to/interpreter`
