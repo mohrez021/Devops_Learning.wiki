@@ -18,7 +18,7 @@ we should learn programming language(bash script, python, golang) in order to wr
 - How does unix base OS recognize a file is executable:
   - compiled app: with file headers that shows this is a linked binary with a special format.
   - script (interpreter) app: with `#!/path/to/interpreter`
-
+- **identifier**: An identifier is a name used to identify a unique element in a computer program, such as a variable, function, class, or module. An identifier is a sequence of characters that adhere to the syntax rules of the programming language, such as being alphanumeric, starting with a letter, and not containing any spaces or special characters.هرچیزی که در زبان برنامه نویسی بهش اسم بدیم و صداش بزنیم 
 - ex1:
 > mkdir bash_dir && cd bash_dir && touch test.sh && chmod +x test.sh
 ```
@@ -30,3 +30,12 @@ echo "hello devops"
 #!/usr/bin/python3
 print("hello devops")
 ```
+---
+## bash variables principles
+
+    1. Naming conventions: Variable names can contain letters, numbers, and underscores, but must start with a letter or an underscore. It's a good practice to use descriptive, all-capital names for environment variables and all-lowercase names for other variables.
+    2. Assigning values: You can assign values to variables using the "=" operator, like this: variable_name=value. No spaces are allowed around the "=" operator.
+    3. Referencing values: To reference the value of a variable, you must precede the variable name with a "$" symbol, like this: $variable_name.
+    4. Quoting: When assigning values to variables, you can use single or double quotes to define the value. Single quotes (' ') preserve the literal value of all characters within the quotes, while double quotes (" ") allow for the interpretation of variables within the quotes.
+    5. Scope: Variables in Bash have either a local or global scope. Local variables are only available within the current shell or script, while global variables are available throughout the system.
+    6. Export: To make a variable available to child processes, you must export it using the "export" command, like this: export variable_name.
