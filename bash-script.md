@@ -136,11 +136,11 @@ Hello
 Here is a list of all the special variables in Bash scripts:
 
     $#: number of arguments passed to the script
-    $@: all the arguments passed to the script as separate words
+    "$@": all the arguments passed to the script as separate words (in loop you can see it. iterate number = argumans number)
+    "$*": all the arguments passed to the script as one string (iterate one time)
     $?: exit status of the last executed command
     $0: name of the script itself
     $1, $2, ...: positional parameters, representing the values of the script's arguments
-    $, $@: similar to $@, but when enclosed in double quotes, $ returns all the arguments as a single word.
     $!: process ID of the last executed background command
     $_: the last argument of the previous command
     $$: represents the process ID of the script itself.
@@ -149,6 +149,17 @@ Here is a list of all the special variables in Bash scripts:
     $PS2: the secondary command prompt string, used when entering multi-line commands
     $RANDOM: a random integer between 0 and 32767
     $LINENO: the current line number in the script
+ex:
+```
+#!/bin/bash
+for i in "$*"; do
+  echo $i
+done
+
+for i in "$@"; do
+  echo $i
+done
+```
 
 These variables have specific uses and can be utilized to control the flow, manipulate arguments, and provide information about the script and its environment.
 
