@@ -18,3 +18,15 @@ we should learn programming language(bash script, python, golang) in order to wr
 - How does unix base OS recognize a file is executable:
   - compiled app: with file headers that shows this is a linked binary with a special format.
   - script (interpreter) app: with `#!/path/to/interpreter`
+
+- ex1:
+> mkdir bash_dir && cd bash_dir && touch test.sh && chmod +x test.sh
+```
+#!/bin/bash
+echo "hello devops"
+```
+> mkdir python_dir && cd python_dir && touch test.py && chmod +x test.py
+```
+#!/usr/bin/python3
+print("hello devops")
+```
