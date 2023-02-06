@@ -33,9 +33,24 @@ print("hello devops")
 ---
 ## bash variables principles
 
-    1. Naming conventions: Variable names can contain letters, numbers, and underscores, but must start with a letter or an underscore. It's a good practice to use descriptive, all-capital names for environment variables and all-lowercase names for other variables.
+    1. Naming conventions: Variable names can contain letters, numbers, and underscores, but must start with a letter or an underscore. It's case sensetive. It's a good practice to use descriptive, all-capital names for environment variables and all-lowercase names for other variables.
     2. Assigning values: You can assign values to variables using the "=" operator, like this: variable_name=value. No spaces are allowed around the "=" operator.
     3. Referencing values: To reference the value of a variable, you must precede the variable name with a "$" symbol, like this: $variable_name.
     4. Quoting: When assigning values to variables, you can use single or double quotes to define the value. Single quotes (' ') preserve the literal value of all characters within the quotes, while double quotes (" ") allow for the interpretation of variables within the quotes.
     5. Scope: Variables in Bash have either a local or global scope. Local variables are only available within the current shell or script, while global variables are available throughout the system.
     6. Export: To make a variable available to child processes, you must export it using the "export" command, like this: export variable_name.
+
+ex2: define variable
+```
+#!/bin/bash
+CLASS="Hello Devops" #CLASS="Hello Devops" ~= CLASS=Hello\ Devops
+echo $CLASS
+```
+ex3: change value of a variable
+```
+#!/bin/bash
+CLASS=Hello
+echo $CLASS
+CLASS=Devops
+echo $CLASS
+```
