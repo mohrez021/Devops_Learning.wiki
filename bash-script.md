@@ -54,3 +54,38 @@ echo $CLASS
 CLASS=Devops
 echo $CLASS
 ```
+ex4: define readonly variable
+```
+#!/bin/bash
+CLASS=Hello
+readonly CLASS
+echo $CLASS
+CLASS=Devops
+echo $CLASS
+```
+output:
+```
+ Hello
+./test.sh: line 5: CLASS: readonly variable
+ Hello
+```
+
+### set -e
+- In Bash, the "set -e" command is used to make the script exit immediately if a command returns a non-zero exit status. In other words, if a command in the script fails, the script will stop executing any further commands and exit immediately. This is useful for scripts that should not continue if a critical step fails, for example, a script that performs some setup tasks before executing another script.
+The "set -e" command can be useful for ensuring that your script is robust and stops execution as soon as a problem is encountered, rather than continuing to execute subsequent commands that may depend on the success of previous commands.
+
+ex5: exit immediately if a command returns a non-zero exit status
+```
+#!/bin/bash
+set -e
+CLASS=Hello
+readonly CLASS
+echo $CLASS
+CLASS=Devops
+echo $CLASS
+```
+output:
+```
+Hello
+./test.sh: line 6: CLASS: readonly variable
+```
