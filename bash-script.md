@@ -174,15 +174,37 @@ ex8: cause we call a python script in shell (different process), The process IDs
 ```
 #!/bin/bash
 CLASS="Devops"
-echo $CLASS
-echo $$
-python test.py
-
+echo "CLASS=$CLASS in shell"
+echo "test.sh_PID=$$"
+python3 test.py
 ```
 - test.py
 ```
-#/usr/bin/python
-from os import environ
-print(environ.get("CLASS", "NONE"))
-print(os.getpid())
+#!/usr/bin/python3
+from os import environ, getpid
+print(f'CLASS={environ.get("CLASS", "NONE")} in python')
+print(f'test.py_PID={getpid()}')
+```
+output:
+```
+CLASS=**Devops** in shell
+test.sh_PID=**1673**
+CLASS=**NONE** in python
+test.py_PID=**1674**
+```
+- ex9: how child process could access the local variable? we should **export** it
+- test.sh
+```
+#!/bin/bash
+CLASS="Devops"
+echo "CLASS=$CLASS in shell"
+echo "test.sh_PID=$$"
+python3 test.py
+```
+- test.py
+```
+#!/usr/bin/python3
+from os import environ, getpid
+print(f'CLASS={environ.get("CLASS", "NONE")} in python')
+print(f'test.py_PID={getpid()}')
 ```
