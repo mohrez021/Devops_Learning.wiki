@@ -2,7 +2,7 @@
 we should learn programming language(bash script, python, golang) in order to write automation scripts(trigger pipeline, backup, restore, renew certificate,...), add some features to applications, midleware apps, controller, provider, operator,...
 
 - an accounting application (main app)--> **developers** 
-- some policies should execute on production environment (sentinel, opa, tf2, compliance) --> **platform engineering tream**
+- some policies should execute on production environment (sentinel, opa, tf2, compliance) --> **platform engineering team**
 
   - ***Sentinel** is a multi-cloud infrastructure as code (IaC) tool developed by Hashicorp. It helps organizations define and enforce policies for their cloud infrastructure.*
   - ***OPA (Open Policy Agent)**: OPA is an open-source, general-purpose policy engine that can be used to enforce policies across multiple platforms and technologies. It can be used to implement fine-grained access control, data validation, and other policy-related tasks.*
