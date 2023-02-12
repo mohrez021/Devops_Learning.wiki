@@ -33,7 +33,7 @@ print("hello devops")
 ---
 ## bash variables principles
 
-    1. Naming conventions: Variable names can contain letters, numbers, and underscores, but must start with a letter or an underscore. It's case sensetive. It's a good practice to use descriptive, all-capital names for environment variables and all-lowercase names for other variables.
+    1. Naming conventions: Variable names can contain **letters** (capital or lower), **numbers**, and **underscores**, **but must start with a letter or an underscore**. It's case sensetive. It's a good practice to use descriptive, all-capital names for environment variables and all-lowercase names for other variables.
     2. Assigning values: You can assign values to variables using the "=" operator, like this: variable_name=value. No spaces are allowed around the "=" operator.
     3. Referencing values: To reference the value of a variable, you must precede the variable name with a "$" symbol, like this: $variable_name.
     4. Quoting: When assigning values to variables, you can use single or double quotes to define the value. Single quotes (' ') preserve the literal value of all characters within the quotes, while double quotes (" ") allow for the interpretation of variables within the quotes.
