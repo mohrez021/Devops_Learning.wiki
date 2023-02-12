@@ -207,7 +207,7 @@ test.py_PID=1674
 - test.sh
 ```
 #!/bin/bash
-CLASS="Devops"
+export CLASS="Devops"
 echo "CLASS=$CLASS in shell"
 echo "test.sh_PID=$$"
 python3 test.py
