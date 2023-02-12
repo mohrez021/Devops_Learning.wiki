@@ -65,7 +65,7 @@ function my_func {
 
  
 
-- ex2: define variable
+- ex2: define variable (for string value --> use "")
 ```
 #!/bin/bash
 CLASS="Hello Devops" #CLASS="Hello Devops" ~= CLASS=Hello\ Devops
